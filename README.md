@@ -18,9 +18,3 @@ This repository contains my completed solutions for the first five CSS exercises
 - **DRY (Don't Repeat Yourself) CSS**: Grouping shared properties to keep stylesheets maintainable.
 - **DOM Targeting**: Navigating parent-child relationships in HTML without over-relying on extra classes or IDs.
 
-## How to View
-
-1. Clone this repository:
-   ```bash
-   git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-
