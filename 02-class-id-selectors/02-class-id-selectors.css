@@ -1,0 +1,19 @@
+.one , .two , .four {
+  background-color: lightpink;
+  font-family: Verdana, DejaVu Sans, sans-serif;
+  }
+
+#IdOne {
+  color: blue;
+  font-size: 36px;
+  }
+
+.cooler {
+  font-size: 24px;
+  }
+
+#three {
+  background-color: lightgreen;
+  font-size: 24px;
+  font-weight: bold;
+  }
