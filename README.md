@@ -11,7 +11,7 @@ This repository contains my completed solutions for the first five CSS exercises
 3. **03-grouping-selectors**: Reduced code repetition by grouping multiple selectors that share identical style declarations.
 4. **04-chaining-selectors**: Combined multiple selectors without spaces to target elements matching all specified criteria simultaneously.
 5. **05-descendant-combinator**: Styled nested HTML elements selectively using descendant combinators rather than adding extra classes.
-
+6. **01-cascade-fix**: Practiced resolving CSS conflicts by understanding the cascade, specificity, and source order to ensure the correct styles are applied.
 ## Key Takeaways & Skills Practiced
 
 - **The Cascade & Specificity**: Understanding how conflicting rules resolve based on selector weight and source order.
