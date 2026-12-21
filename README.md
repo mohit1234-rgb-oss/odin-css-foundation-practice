@@ -12,6 +12,7 @@ This repository contains my completed solutions for the first five CSS exercises
 4. **04-chaining-selectors**: Combined multiple selectors without spaces to target elements matching all specified criteria simultaneously.
 5. **05-descendant-combinator**: Styled nested HTML elements selectively using descendant combinators rather than adding extra classes.
 6. **01-cascade-fix**: Practiced resolving CSS conflicts by understanding the cascade, specificity, and source order to ensure the correct styles are applied.
+7. **margin-and-padding**: Practiced controlling spacing in web layouts using margin, padding, and the CSS box model.
 ## Key Takeaways & Skills Practiced
 
 - **The Cascade & Specificity**: Understanding how conflicting rules resolve based on selector weight and source order.
